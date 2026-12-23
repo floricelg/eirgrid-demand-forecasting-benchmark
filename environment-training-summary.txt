@@ -1,0 +1,26 @@
+Original run: Windows / Python 3.14.7
+Torch runtime from archived run: 2.16.0+cpu
+Versions extracted from the final pip freeze (direct plus selected transitive dependencies):
+numpy==2.5.3
+pandas==2.3.3
+scikit-learn==1.10.0
+scipy==1.18.1
+openpyxl==3.1.5
+matplotlib==3.11.2
+torch==2.16.0
+joblib==1.6.0
+threadpoolctl==3.8.0
+contourpy==1.4.0
+cycler==0.12.1
+fonttools==4.69.1
+kiwisolver==1.5.1
+packaging==26.3
+pillow==13.0.0
+pyparsing==3.3.4
+pytz==2026.6
+networkx==3.7
+sympy==1.14.0
+fsspec==2026.9.0
+et-xmlfile==2.0.0
+
+Machine-specific file URLs, unrelated Conda packages and unidentified local builds have been omitted. This is a version summary, not a fully portable lockfile.

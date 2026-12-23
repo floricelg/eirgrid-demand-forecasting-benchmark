@@ -1,0 +1,444 @@
+{
+  "stage": "full",
+  "seed": 73,
+  "stride": 1,
+  "latency_steps": 0,
+  "epochs_max": 40,
+  "horizons": {
+    "24h": 96,
+    "7d": 672,
+    "14d": 1344
+  },
+  "features": [
+    "lag_0",
+    "lag_1",
+    "lag_4",
+    "lag_96",
+    "lag_192",
+    "lag_672",
+    "mean_96",
+    "mean_672",
+    "std_96",
+    "seasonal_naive",
+    "target_hour_sin",
+    "target_hour_cos",
+    "target_week_sin",
+    "target_week_cos",
+    "target_year_sin",
+    "target_year_cos",
+    "target_weekend",
+    "target_holiday_2025"
+  ],
+  "lags": [
+    0,
+    1,
+    4,
+    96,
+    192,
+    672
+  ],
+  "holiday_dates": [
+    "2025-01-01",
+    "2025-02-03",
+    "2025-03-17",
+    "2025-04-21",
+    "2025-05-05",
+    "2025-06-02",
+    "2025-08-04",
+    "2025-10-27",
+    "2025-12-25",
+    "2025-12-26"
+  ],
+  "split": "common target dates, 14d embargo: train / tune 35d / calibration 35d / test 56d",
+  "assumption": "latency=0 assumes demand at origin is known; latency=1 is sensitivity",
+  "risk": "additive residual calibration by tau; marginal, not fully conditional; no weather",
+  "models": {
+    "24h": {
+      "Seasonal Naive": {
+        "rule": "target - ceil((lead+latency)/672)*672"
+      },
+      "Ridge": {
+        "selected_parameters": {
+          "alpha": 100.0
+        },
+        "full_parameters": {
+          "memory": null,
+          "steps": [
+            [
+              "standardscaler",
+              "StandardScaler()"
+            ],
+            [
+              "ridge",
+              "Ridge(alpha=100.0)"
+            ]
+          ],
+          "transform_input": [
+            "X_val"
+          ],
+          "verbose": false,
+          "standardscaler": "StandardScaler()",
+          "ridge": "Ridge(alpha=100.0)",
+          "standardscaler__copy": true,
+          "standardscaler__with_mean": true,
+          "standardscaler__with_std": true,
+          "ridge__alpha": 100.0,
+          "ridge__copy_X": true,
+          "ridge__fit_intercept": true,
+          "ridge__max_iter": null,
+          "ridge__positive": false,
+          "ridge__random_state": null,
+          "ridge__solver": "auto",
+          "ridge__tol": 0.0001
+        },
+        "tune_MAE": 115.57374655022323,
+        "selection": "lowest MAE on tune; no refit"
+      },
+      "Random Forest": {
+        "selected_parameters": {
+          "n_estimators": 100,
+          "max_depth": 18,
+          "min_samples_leaf": 4,
+          "max_features": 0.8
+        },
+        "full_parameters": {
+          "bootstrap": true,
+          "categorical_features": null,
+          "ccp_alpha": 0.0,
+          "criterion": "squared_error",
+          "max_depth": 18,
+          "max_features": 0.8,
+          "max_leaf_nodes": null,
+          "max_samples": null,
+          "min_impurity_decrease": 0.0,
+          "min_samples_leaf": 4,
+          "min_samples_split": 2,
+          "min_weight_fraction_leaf": 0.0,
+          "monotonic_cst": null,
+          "n_estimators": 100,
+          "n_jobs": 2,
+          "oob_score": false,
+          "random_state": 73,
+          "verbose": 0,
+          "warm_start": false
+        },
+        "tune_MAE": 81.05797897449399,
+        "selection": "lowest MAE on tune; no refit"
+      },
+      "Gradient Boosting": {
+        "selected_parameters": {
+          "max_iter": 150,
+          "learning_rate": 0.05,
+          "max_leaf_nodes": 31,
+          "l2_regularization": 2.0
+        },
+        "full_parameters": {
+          "categorical_features": "from_dtype",
+          "early_stopping": false,
+          "interaction_cst": null,
+          "l2_regularization": 2.0,
+          "learning_rate": 0.05,
+          "loss": "squared_error",
+          "max_bins": 255,
+          "max_depth": null,
+          "max_features": 1.0,
+          "max_iter": 150,
+          "max_leaf_nodes": 31,
+          "min_samples_leaf": 20,
+          "monotonic_cst": null,
+          "n_iter_no_change": 10,
+          "quantile": null,
+          "random_state": 73,
+          "scoring": "loss",
+          "tol": 1e-07,
+          "validation_fraction": 0.1,
+          "verbose": 0,
+          "warm_start": false
+        },
+        "tune_MAE": 83.68959475004307,
+        "selection": "lowest MAE on tune; no refit"
+      },
+      "LSTM": {
+        "hidden": 32,
+        "layers": 1,
+        "head_hidden": 32,
+        "dropout": 0.1,
+        "optimizer": "AdamW",
+        "lr": 0.0015,
+        "weight_decay": 0.0001,
+        "loss": "MAE",
+        "batch_size": 256,
+        "patience": 6,
+        "clip_norm": 1.0,
+        "best_epoch": 4,
+        "epochs_run": 10,
+        "best_tune_MAE": 90.17487335205078,
+        "seconds": 26.73133169999346,
+        "parameters": 6145,
+        "torch": "2.16.0+cpu",
+        "history_samples": 48,
+        "history_step_quarter_hours": 4
+      }
+    },
+    "7d": {
+      "Seasonal Naive": {
+        "rule": "target - ceil((lead+latency)/672)*672"
+      },
+      "Ridge": {
+        "selected_parameters": {
+          "alpha": 100.0
+        },
+        "full_parameters": {
+          "memory": null,
+          "steps": [
+            [
+              "standardscaler",
+              "StandardScaler()"
+            ],
+            [
+              "ridge",
+              "Ridge(alpha=100.0)"
+            ]
+          ],
+          "transform_input": [
+            "X_val"
+          ],
+          "verbose": false,
+          "standardscaler": "StandardScaler()",
+          "ridge": "Ridge(alpha=100.0)",
+          "standardscaler__copy": true,
+          "standardscaler__with_mean": true,
+          "standardscaler__with_std": true,
+          "ridge__alpha": 100.0,
+          "ridge__copy_X": true,
+          "ridge__fit_intercept": true,
+          "ridge__max_iter": null,
+          "ridge__positive": false,
+          "ridge__random_state": null,
+          "ridge__solver": "auto",
+          "ridge__tol": 0.0001
+        },
+        "tune_MAE": 173.64886664033384,
+        "selection": "lowest MAE on tune; no refit"
+      },
+      "Random Forest": {
+        "selected_parameters": {
+          "n_estimators": 100,
+          "max_depth": 18,
+          "min_samples_leaf": 4,
+          "max_features": 0.8
+        },
+        "full_parameters": {
+          "bootstrap": true,
+          "categorical_features": null,
+          "ccp_alpha": 0.0,
+          "criterion": "squared_error",
+          "max_depth": 18,
+          "max_features": 0.8,
+          "max_leaf_nodes": null,
+          "max_samples": null,
+          "min_impurity_decrease": 0.0,
+          "min_samples_leaf": 4,
+          "min_samples_split": 2,
+          "min_weight_fraction_leaf": 0.0,
+          "monotonic_cst": null,
+          "n_estimators": 100,
+          "n_jobs": 2,
+          "oob_score": false,
+          "random_state": 73,
+          "verbose": 0,
+          "warm_start": false
+        },
+        "tune_MAE": 110.98666263074809,
+        "selection": "lowest MAE on tune; no refit"
+      },
+      "Gradient Boosting": {
+        "selected_parameters": {
+          "max_iter": 150,
+          "learning_rate": 0.05,
+          "max_leaf_nodes": 31,
+          "l2_regularization": 2.0
+        },
+        "full_parameters": {
+          "categorical_features": "from_dtype",
+          "early_stopping": false,
+          "interaction_cst": null,
+          "l2_regularization": 2.0,
+          "learning_rate": 0.05,
+          "loss": "squared_error",
+          "max_bins": 255,
+          "max_depth": null,
+          "max_features": 1.0,
+          "max_iter": 150,
+          "max_leaf_nodes": 31,
+          "min_samples_leaf": 20,
+          "monotonic_cst": null,
+          "n_iter_no_change": 10,
+          "quantile": null,
+          "random_state": 73,
+          "scoring": "loss",
+          "tol": 1e-07,
+          "validation_fraction": 0.1,
+          "verbose": 0,
+          "warm_start": false
+        },
+        "tune_MAE": 107.55817512984306,
+        "selection": "lowest MAE on tune; no refit"
+      },
+      "LSTM": {
+        "hidden": 32,
+        "layers": 1,
+        "head_hidden": 32,
+        "dropout": 0.1,
+        "optimizer": "AdamW",
+        "lr": 0.0015,
+        "weight_decay": 0.0001,
+        "loss": "MAE",
+        "batch_size": 256,
+        "patience": 6,
+        "clip_norm": 1.0,
+        "best_epoch": 13,
+        "epochs_run": 19,
+        "best_tune_MAE": 101.8768310546875,
+        "seconds": 73.97626820008736,
+        "parameters": 6145,
+        "torch": "2.16.0+cpu",
+        "history_samples": 48,
+        "history_step_quarter_hours": 4
+      }
+    },
+    "14d": {
+      "Seasonal Naive": {
+        "rule": "target - ceil((lead+latency)/672)*672"
+      },
+      "Ridge": {
+        "selected_parameters": {
+          "alpha": 100.0
+        },
+        "full_parameters": {
+          "memory": null,
+          "steps": [
+            [
+              "standardscaler",
+              "StandardScaler()"
+            ],
+            [
+              "ridge",
+              "Ridge(alpha=100.0)"
+            ]
+          ],
+          "transform_input": [
+            "X_val"
+          ],
+          "verbose": false,
+          "standardscaler": "StandardScaler()",
+          "ridge": "Ridge(alpha=100.0)",
+          "standardscaler__copy": true,
+          "standardscaler__with_mean": true,
+          "standardscaler__with_std": true,
+          "ridge__alpha": 100.0,
+          "ridge__copy_X": true,
+          "ridge__fit_intercept": true,
+          "ridge__max_iter": null,
+          "ridge__positive": false,
+          "ridge__random_state": null,
+          "ridge__solver": "auto",
+          "ridge__tol": 0.0001
+        },
+        "tune_MAE": 177.7911615009728,
+        "selection": "lowest MAE on tune; no refit"
+      },
+      "Random Forest": {
+        "selected_parameters": {
+          "n_estimators": 100,
+          "max_depth": 10,
+          "min_samples_leaf": 12,
+          "max_features": 0.8
+        },
+        "full_parameters": {
+          "bootstrap": true,
+          "categorical_features": null,
+          "ccp_alpha": 0.0,
+          "criterion": "squared_error",
+          "max_depth": 10,
+          "max_features": 0.8,
+          "max_leaf_nodes": null,
+          "max_samples": null,
+          "min_impurity_decrease": 0.0,
+          "min_samples_leaf": 12,
+          "min_samples_split": 2,
+          "min_weight_fraction_leaf": 0.0,
+          "monotonic_cst": null,
+          "n_estimators": 100,
+          "n_jobs": 2,
+          "oob_score": false,
+          "random_state": 73,
+          "verbose": 0,
+          "warm_start": false
+        },
+        "tune_MAE": 139.63637645711407,
+        "selection": "lowest MAE on tune; no refit"
+      },
+      "Gradient Boosting": {
+        "selected_parameters": {
+          "max_iter": 150,
+          "learning_rate": 0.05,
+          "max_leaf_nodes": 31,
+          "l2_regularization": 2.0
+        },
+        "full_parameters": {
+          "categorical_features": "from_dtype",
+          "early_stopping": false,
+          "interaction_cst": null,
+          "l2_regularization": 2.0,
+          "learning_rate": 0.05,
+          "loss": "squared_error",
+          "max_bins": 255,
+          "max_depth": null,
+          "max_features": 1.0,
+          "max_iter": 150,
+          "max_leaf_nodes": 31,
+          "min_samples_leaf": 20,
+          "monotonic_cst": null,
+          "n_iter_no_change": 10,
+          "quantile": null,
+          "random_state": 73,
+          "scoring": "loss",
+          "tol": 1e-07,
+          "validation_fraction": 0.1,
+          "verbose": 0,
+          "warm_start": false
+        },
+        "tune_MAE": 132.93851156608793,
+        "selection": "lowest MAE on tune; no refit"
+      },
+      "LSTM": {
+        "hidden": 32,
+        "layers": 1,
+        "head_hidden": 32,
+        "dropout": 0.1,
+        "optimizer": "AdamW",
+        "lr": 0.0015,
+        "weight_decay": 0.0001,
+        "loss": "MAE",
+        "batch_size": 256,
+        "patience": 6,
+        "clip_norm": 1.0,
+        "best_epoch": 10,
+        "epochs_run": 16,
+        "best_tune_MAE": 96.80355834960938,
+        "seconds": 53.97558179998305,
+        "parameters": 6145,
+        "torch": "2.16.0+cpu",
+        "history_samples": 48,
+        "history_step_quarter_hours": 4
+      }
+    }
+  },
+  "versions": {
+    "python": "3.14.7",
+    "numpy": "2.5.3",
+    "pandas": "2.3.3",
+    "sklearn": "1.10.0"
+  }
+}

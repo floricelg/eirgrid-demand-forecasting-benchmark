@@ -1,0 +1,3 @@
+PASS: common targets, source observations, baseline, causal refit split, complete predictions, recomputed metrics.
+Intervals are unadjusted moving-block bootstrap; p-values are approximate HAC with Holm adjustment.
+This is a post-hoc robustness experiment, not an independent prospective validation.

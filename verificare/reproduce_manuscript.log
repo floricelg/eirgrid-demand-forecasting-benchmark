@@ -1,0 +1,190 @@
+Reports saved: ./rezultate_reproduse/full_stride1_latency0/seed_13/tabele
+PASS 24h: 60480 records, 5 models, test=5376
+PASS 7d: 60480 records, 5 models, test=5376
+PASS 14d: 60480 records, 5 models, test=5376
+PASS common target grid, source lineage, separate calibration and reproduced metrics.
+Checks cannot establish real-time availability, scientific validity or external generalization.
+Reports saved: ./rezultate_reproduse/full_stride1_latency0/seed_37/tabele
+PASS 24h: 60480 records, 5 models, test=5376
+PASS 7d: 60480 records, 5 models, test=5376
+PASS 14d: 60480 records, 5 models, test=5376
+PASS common target grid, source lineage, separate calibration and reproduced metrics.
+Checks cannot establish real-time availability, scientific validity or external generalization.
+Reports saved: ./rezultate_reproduse/full_stride1_latency0/seed_73/tabele
+PASS 24h: 60480 records, 5 models, test=5376
+PASS 7d: 60480 records, 5 models, test=5376
+PASS 14d: 60480 records, 5 models, test=5376
+PASS common target grid, source lineage, separate calibration and reproduced metrics.
+Checks cannot establish real-time availability, scientific validity or external generalization.
+Reports saved: ./rezultate_reproduse/full_stride1_latency1/seed_13/tabele
+PASS 24h: 60480 records, 5 models, test=5376
+PASS 7d: 60480 records, 5 models, test=5376
+PASS 14d: 60480 records, 5 models, test=5376
+PASS common target grid, source lineage, separate calibration and reproduced metrics.
+Checks cannot establish real-time availability, scientific validity or external generalization.
+Four article figures saved: ./rezultate_reproduse/figuri_articol
+PASS latency=0, seed=13: source lineage, quantiles and all six numerical tables.
+PASS latency=0, seed=37: source lineage, quantiles and all six numerical tables.
+PASS latency=0, seed=73: source lineage, quantiles and all six numerical tables.
+PASS latency=1, seed=13: source lineage, quantiles and all six numerical tables.
+PASS combined accuracy, H3 interaction analysis and seed sensitivity.
+PASS regenerated the four article figures from verified results.
+Scope: numerical reproduction from archived forecasts; no model refitting.
+NOT proof of real-time availability, external validation or independent replication.
+horizon regime             model        MAE  bias_actual_minus_prediction
+    24h frozen Gradient Boosting 222.573137                    166.960771
+    24h frozen              LSTM 139.821159                    -89.179122
+    24h frozen     Random Forest 175.066626                     65.227458
+    24h frozen             Ridge 132.698990                    -28.598606
+    24h frozen    Seasonal Naive 186.928093                     -9.134834
+    24h  refit Gradient Boosting 189.747793                    122.726792
+    24h  refit              LSTM 114.961247                    -18.860917
+    24h  refit     Random Forest 156.141652                     47.478298
+    24h  refit             Ridge 127.141190                     15.306844
+    24h  refit    Seasonal Naive 186.928093                     -9.134834
+     7d frozen Gradient Boosting 235.664987                    140.445057
+     7d frozen              LSTM 184.822501                     17.555525
+     7d frozen     Random Forest 227.874207                     84.501293
+     7d frozen             Ridge 163.183960                    -11.702766
+     7d frozen    Seasonal Naive 186.928093                     -9.134834
+     7d  refit Gradient Boosting 207.587037                    100.709971
+     7d  refit              LSTM 166.492716                      2.566114
+     7d  refit     Random Forest 198.595041                     48.844639
+     7d  refit             Ridge 161.946573                     40.968269
+     7d  refit    Seasonal Naive 186.928093                     -9.134834
+    14d frozen Gradient Boosting 216.179944                    117.673411
+    14d frozen              LSTM 265.413090                    189.442092
+    14d frozen     Random Forest 234.269658                    155.840094
+    14d frozen             Ridge 194.631920                     59.477085
+    14d frozen    Seasonal Naive 233.102005                     30.973185
+    14d  refit Gradient Boosting 190.121564                     83.994501
+    14d  refit              LSTM 183.790691                     67.162345
+    14d  refit     Random Forest 200.044003                     99.814584
+    14d  refit             Ridge 194.619121                     87.499691
+    14d  refit    Seasonal Naive 233.102005                     30.973185
+horizon regime             model        MAE  bias_actual_minus_prediction
+    24h frozen Gradient Boosting 222.573137                    166.960771
+    24h frozen              LSTM 153.628833                     76.054370
+    24h frozen     Random Forest 174.731988                     64.032039
+    24h frozen             Ridge 132.698990                    -28.598606
+    24h frozen    Seasonal Naive 186.928093                     -9.134834
+    24h  refit Gradient Boosting 189.747793                    122.726792
+    24h  refit              LSTM 117.651140                     13.909848
+    24h  refit     Random Forest 150.398017                     38.540026
+    24h  refit             Ridge 127.141190                     15.306844
+    24h  refit    Seasonal Naive 186.928093                     -9.134834
+     7d frozen Gradient Boosting 235.664987                    140.445057
+     7d frozen              LSTM 210.573265                    102.931943
+     7d frozen     Random Forest 228.124400                     85.595327
+     7d frozen             Ridge 163.183960                    -11.702766
+     7d frozen    Seasonal Naive 186.928093                     -9.134834
+     7d  refit Gradient Boosting 207.587037                    100.709971
+     7d  refit              LSTM 173.711995                    -14.794195
+     7d  refit     Random Forest 200.689996                     47.885468
+     7d  refit             Ridge 161.946573                     40.968269
+     7d  refit    Seasonal Naive 186.928093                     -9.134834
+    14d frozen Gradient Boosting 216.179944                    117.673411
+    14d frozen              LSTM 210.565992                    117.753817
+    14d frozen     Random Forest 229.006180                    141.893119
+    14d frozen             Ridge 194.631920                     59.477085
+    14d frozen    Seasonal Naive 233.102005                     30.973185
+    14d  refit Gradient Boosting 190.121564                     83.994501
+    14d  refit              LSTM 170.483754                     42.795748
+    14d  refit     Random Forest 201.814709                     95.562887
+    14d  refit             Ridge 194.619121                     87.499691
+    14d  refit    Seasonal Naive 233.102005                     30.973185
+horizon regime             model        MAE  bias_actual_minus_prediction
+    24h frozen Gradient Boosting 222.573137                    166.960771
+    24h frozen              LSTM 123.893773                    -42.210650
+    24h frozen     Random Forest 169.183466                     63.168984
+    24h frozen             Ridge 132.698990                    -28.598606
+    24h frozen    Seasonal Naive 186.928093                     -9.134834
+    24h  refit Gradient Boosting 189.747793                    122.726792
+    24h  refit              LSTM 118.040273                    -16.216397
+    24h  refit     Random Forest 154.160815                     42.164223
+    24h  refit             Ridge 127.141190                     15.306844
+    24h  refit    Seasonal Naive 186.928093                     -9.134834
+     7d frozen Gradient Boosting 235.664987                    140.445057
+     7d frozen              LSTM 224.685105                     97.080876
+     7d frozen     Random Forest 227.188507                     81.114964
+     7d frozen             Ridge 163.183960                    -11.702766
+     7d frozen    Seasonal Naive 186.928093                     -9.134834
+     7d  refit Gradient Boosting 207.587037                    100.709971
+     7d  refit              LSTM 175.330181                     13.380566
+     7d  refit     Random Forest 202.035578                     52.225036
+     7d  refit             Ridge 161.946573                     40.968269
+     7d  refit    Seasonal Naive 186.928093                     -9.134834
+    14d frozen Gradient Boosting 216.179944                    117.673411
+    14d frozen              LSTM 246.394591                    166.184831
+    14d frozen     Random Forest 227.389779                    136.984885
+    14d frozen             Ridge 194.631920                     59.477085
+    14d frozen    Seasonal Naive 233.102005                     30.973185
+    14d  refit Gradient Boosting 190.121564                     83.994501
+    14d  refit              LSTM 179.805275                     60.559173
+    14d  refit     Random Forest 199.314341                     90.080532
+    14d  refit             Ridge 194.619121                     87.499691
+    14d  refit    Seasonal Naive 233.102005                     30.973185
+horizon regime             model        MAE  bias_actual_minus_prediction
+    24h frozen Gradient Boosting 258.656619                    216.592011
+    24h frozen              LSTM 137.932821                    -83.741929
+    24h frozen     Random Forest 169.922684                     54.245070
+    24h frozen             Ridge 135.560548                    -29.656807
+    24h frozen    Seasonal Naive 186.928093                     -9.134834
+    24h  refit Gradient Boosting 194.802600                    126.050321
+    24h  refit              LSTM 114.421366                      2.847224
+    24h  refit     Random Forest 158.905369                     43.689911
+    24h  refit             Ridge 128.704713                     15.126046
+    24h  refit    Seasonal Naive 186.928093                     -9.134834
+     7d frozen Gradient Boosting 233.628290                    141.067617
+     7d frozen              LSTM 209.267500                     73.305240
+     7d frozen     Random Forest 221.835938                     88.694577
+     7d frozen             Ridge 168.498840                     -5.446927
+     7d frozen    Seasonal Naive 233.102005                     30.973185
+     7d  refit Gradient Boosting 213.570980                    113.638264
+     7d  refit              LSTM 170.600070                     16.332440
+     7d  refit     Random Forest 197.558232                     57.780687
+     7d  refit             Ridge 166.387966                     42.983827
+     7d  refit    Seasonal Naive 233.102005                     30.973185
+    14d frozen Gradient Boosting 211.143442                    107.397875
+    14d frozen              LSTM 262.591300                    189.340232
+    14d frozen     Random Forest 231.455888                    137.561807
+    14d frozen             Ridge 197.361049                     58.115301
+    14d frozen    Seasonal Naive 283.678713                     88.703307
+    14d  refit Gradient Boosting 191.660757                     89.553737
+    14d  refit              LSTM 195.698058                     86.966585
+    14d  refit     Random Forest 195.845926                     81.626620
+    14d  refit             Ridge 198.069603                     88.771953
+    14d  refit    Seasonal Naive 283.678713                     88.703307
+horizon regime             model        MAE  bias_actual_minus_prediction
+    24h frozen Gradient Boosting 221.243523                    167.129836
+    24h frozen     Random Forest 175.675719                     66.012107
+    24h frozen             Ridge 132.698990                    -28.598606
+    24h frozen    Seasonal Naive 186.928093                     -9.134834
+    24h  refit Gradient Boosting 192.601196                    124.291236
+    24h  refit     Random Forest 154.298543                     47.221681
+    24h  refit             Ridge 127.141190                     15.306844
+    24h  refit    Seasonal Naive 186.928093                     -9.134834
+     7d frozen Gradient Boosting 233.863219                    133.654209
+     7d frozen     Random Forest 225.338386                     84.245899
+     7d frozen             Ridge 163.183960                    -11.702766
+     7d frozen    Seasonal Naive 186.928093                     -9.134834
+     7d  refit Gradient Boosting 215.367414                    114.593958
+     7d  refit     Random Forest 203.228665                     52.377769
+     7d  refit             Ridge 161.946573                     40.968269
+     7d  refit    Seasonal Naive 186.928093                     -9.134834
+    14d frozen Gradient Boosting 213.988884                    120.622807
+    14d frozen     Random Forest 228.654489                    145.705290
+    14d frozen             Ridge 194.631920                     59.477085
+    14d frozen    Seasonal Naive 233.102005                     30.973185
+    14d  refit Gradient Boosting 189.648477                     87.322677
+    14d  refit     Random Forest 199.493670                     94.092213
+    14d  refit             Ridge 194.619121                     87.499691
+    14d  refit    Seasonal Naive 233.102005                     30.973185
+PASS all_stride1_latency0/seed_13: source SHA256, forecast lineage, three numerical tables.
+PASS all_stride1_latency0/seed_37: source SHA256, forecast lineage, three numerical tables.
+PASS all_stride1_latency0/seed_73: source SHA256, forecast lineage, three numerical tables.
+PASS all_stride1_latency1/seed_13: source SHA256, forecast lineage, three numerical tables.
+PASS classical_stride1_latency0/seed_13: source SHA256, forecast lineage, three numerical tables.
+PASS aggregated seed sensitivity; no training was performed.
+Scope: archived predictions and metrics, not exact independent model retraining.
+PASS: six figures generated; fonts may differ by environment.

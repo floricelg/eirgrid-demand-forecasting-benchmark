@@ -1,0 +1,134 @@
+{
+  "stage": "classical",
+  "seed": 13,
+  "epochs_max": 40,
+  "stride": 1,
+  "latency": 0,
+  "protocol": "Original tune only; fixed selected parameters; refit on all eligible historical labels strictly before first test issuance's latest observation; no test-driven selection.",
+  "alpha_grid": [
+    0.1,
+    10.0,
+    100.0,
+    300.0,
+    1000.0,
+    3000.0,
+    10000.0,
+    30000.0,
+    100000.0,
+    1000000.0
+  ],
+  "features": [
+    "lag_0",
+    "lag_1",
+    "lag_4",
+    "lag_96",
+    "lag_192",
+    "lag_672",
+    "mean_96",
+    "mean_672",
+    "std_96",
+    "seasonal_naive",
+    "target_hour_sin",
+    "target_hour_cos",
+    "target_week_sin",
+    "target_week_cos",
+    "target_year_sin",
+    "target_year_cos",
+    "target_weekend",
+    "target_holiday_2025"
+  ],
+  "history_len": 48,
+  "history_step": 4,
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "sklearn": "1.8.0"
+  },
+  "source_hashes": {
+    "seasonal_refit.py": "391a72b493aee9f12988de082be11c487059dbf22fd7e9d578833fb226305075",
+    "benchmark.py": "adc43f3f8b19ccc5676c59b38a6f444855fed7ff42cd81d248e07f46c19e4dfe",
+    "data.py": "ffe043da44f7cd466ddfb150ac216d3220131d55c64b64f50f0cffe88b3f0297",
+    "summarize_results.py": "452e93d97fe683cfd78d39aa5b3508c6e8768490dd17c8d1effacf5323696953"
+  },
+  "models": {
+    "24h": {
+      "Ridge": {
+        "selected": {
+          "alpha": 1000.0
+        },
+        "tune_MAE": 110.05916105230902
+      },
+      "Random Forest": {
+        "selected": {
+          "n_estimators": 100,
+          "max_depth": 18,
+          "min_samples_leaf": 4,
+          "max_features": 0.8
+        },
+        "tune_MAE": 80.77172764392068
+      },
+      "Gradient Boosting": {
+        "selected": {
+          "max_iter": 150,
+          "learning_rate": 0.05,
+          "max_leaf_nodes": 31,
+          "l2_regularization": 2.0
+        },
+        "tune_MAE": 85.51670212339044
+      }
+    },
+    "7d": {
+      "Ridge": {
+        "selected": {
+          "alpha": 3000.0
+        },
+        "tune_MAE": 140.48958396500777
+      },
+      "Random Forest": {
+        "selected": {
+          "n_estimators": 100,
+          "max_depth": 18,
+          "min_samples_leaf": 4,
+          "max_features": 0.8
+        },
+        "tune_MAE": 112.62794796491552
+      },
+      "Gradient Boosting": {
+        "selected": {
+          "max_iter": 150,
+          "learning_rate": 0.05,
+          "max_leaf_nodes": 31,
+          "l2_regularization": 2.0
+        },
+        "tune_MAE": 106.82628019154942
+      }
+    },
+    "14d": {
+      "Ridge": {
+        "selected": {
+          "alpha": 3000.0
+        },
+        "tune_MAE": 141.13470001853753
+      },
+      "Random Forest": {
+        "selected": {
+          "n_estimators": 100,
+          "max_depth": 18,
+          "min_samples_leaf": 4,
+          "max_features": 0.8
+        },
+        "tune_MAE": 137.55532175932893
+      },
+      "Gradient Boosting": {
+        "selected": {
+          "max_iter": 150,
+          "learning_rate": 0.05,
+          "max_leaf_nodes": 31,
+          "l2_regularization": 2.0
+        },
+        "tune_MAE": 133.23612005922402
+      }
+    }
+  }
+}

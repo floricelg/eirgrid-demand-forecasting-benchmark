@@ -1,0 +1,5 @@
+PASS 24h: 60480 records, 5 models, test=5376
+PASS 7d: 60480 records, 5 models, test=5376
+PASS 14d: 60480 records, 5 models, test=5376
+PASS common target grid, source lineage, separate calibration and reproduced metrics.
+Checks cannot establish real-time availability, scientific validity or external generalization.

@@ -1,0 +1,11 @@
+test_baseline_parity (test_protocol.ProtocolTests.test_baseline_parity) ... ok
+test_causal_sequence (test_protocol.ProtocolTests.test_causal_sequence) ... ok
+test_common_grid_and_embargo (test_protocol.ProtocolTests.test_common_grid_and_embargo) ... ok
+test_future_perturbation (test_protocol.ProtocolTests.test_future_perturbation) ... ok
+test_latency_one_embargo (test_protocol.ProtocolTests.test_latency_one_embargo) ... ok
+test_statistics (test_protocol.ProtocolTests.test_statistics) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 1.759s
+
+OK

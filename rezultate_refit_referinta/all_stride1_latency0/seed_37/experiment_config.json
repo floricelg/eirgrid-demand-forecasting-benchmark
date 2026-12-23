@@ -1,0 +1,201 @@
+{
+  "stage": "all",
+  "seed": 37,
+  "epochs_max": 40,
+  "stride": 1,
+  "latency": 0,
+  "protocol": "Original tune only; fixed selected parameters; refit on all eligible historical labels strictly before first test issuance's latest observation; no test-driven selection.",
+  "alpha_grid": [
+    0.1,
+    10.0,
+    100.0,
+    300.0,
+    1000.0,
+    3000.0,
+    10000.0,
+    30000.0,
+    100000.0,
+    1000000.0
+  ],
+  "features": [
+    "lag_0",
+    "lag_1",
+    "lag_4",
+    "lag_96",
+    "lag_192",
+    "lag_672",
+    "mean_96",
+    "mean_672",
+    "std_96",
+    "seasonal_naive",
+    "target_hour_sin",
+    "target_hour_cos",
+    "target_week_sin",
+    "target_week_cos",
+    "target_year_sin",
+    "target_year_cos",
+    "target_weekend",
+    "target_holiday_2025"
+  ],
+  "history_len": 48,
+  "history_step": 4,
+  "versions": {
+    "python": "3.14.7",
+    "numpy": "2.5.3",
+    "pandas": "2.3.3",
+    "sklearn": "1.10.0",
+    "torch": "2.16.0+cpu"
+  },
+  "source_hashes": {
+    "seasonal_refit.py": "391a72b493aee9f12988de082be11c487059dbf22fd7e9d578833fb226305075",
+    "benchmark.py": "adc43f3f8b19ccc5676c59b38a6f444855fed7ff42cd81d248e07f46c19e4dfe",
+    "data.py": "ffe043da44f7cd466ddfb150ac216d3220131d55c64b64f50f0cffe88b3f0297",
+    "summarize_results.py": "452e93d97fe683cfd78d39aa5b3508c6e8768490dd17c8d1effacf5323696953"
+  },
+  "models": {
+    "24h": {
+      "Ridge": {
+        "selected": {
+          "alpha": 1000.0
+        },
+        "tune_MAE": 110.05916105230578
+      },
+      "Random Forest": {
+        "selected": {
+          "n_estimators": 100,
+          "max_depth": 18,
+          "min_samples_leaf": 4,
+          "max_features": 0.8
+        },
+        "tune_MAE": 81.59132364254066
+      },
+      "Gradient Boosting": {
+        "selected": {
+          "max_iter": 150,
+          "learning_rate": 0.05,
+          "max_leaf_nodes": 31,
+          "l2_regularization": 2.0
+        },
+        "tune_MAE": 83.68959475004307
+      },
+      "LSTM": {
+        "hidden": 32,
+        "layers": 1,
+        "head_hidden": 32,
+        "dropout": 0.1,
+        "optimizer": "AdamW",
+        "lr": 0.0015,
+        "weight_decay": 0.0001,
+        "loss": "MAE",
+        "batch_size": 256,
+        "patience": 6,
+        "clip_norm": 1.0,
+        "best_epoch": 17,
+        "epochs_run": 23,
+        "best_tune_MAE": 84.69055938720703,
+        "seconds": 58.437509599956684,
+        "parameters": 6145,
+        "torch": "2.16.0+cpu",
+        "history_samples": 48,
+        "history_step_quarter_hours": 4,
+        "refit_epochs": 17
+      }
+    },
+    "7d": {
+      "Ridge": {
+        "selected": {
+          "alpha": 3000.0
+        },
+        "tune_MAE": 140.48958396500666
+      },
+      "Random Forest": {
+        "selected": {
+          "n_estimators": 100,
+          "max_depth": 18,
+          "min_samples_leaf": 4,
+          "max_features": 0.8
+        },
+        "tune_MAE": 110.135697747834
+      },
+      "Gradient Boosting": {
+        "selected": {
+          "max_iter": 150,
+          "learning_rate": 0.05,
+          "max_leaf_nodes": 31,
+          "l2_regularization": 2.0
+        },
+        "tune_MAE": 107.55817512984306
+      },
+      "LSTM": {
+        "hidden": 32,
+        "layers": 1,
+        "head_hidden": 32,
+        "dropout": 0.1,
+        "optimizer": "AdamW",
+        "lr": 0.0015,
+        "weight_decay": 0.0001,
+        "loss": "MAE",
+        "batch_size": 256,
+        "patience": 6,
+        "clip_norm": 1.0,
+        "best_epoch": 8,
+        "epochs_run": 14,
+        "best_tune_MAE": 97.5899658203125,
+        "seconds": 38.96728840004653,
+        "parameters": 6145,
+        "torch": "2.16.0+cpu",
+        "history_samples": 48,
+        "history_step_quarter_hours": 4,
+        "refit_epochs": 8
+      }
+    },
+    "14d": {
+      "Ridge": {
+        "selected": {
+          "alpha": 3000.0
+        },
+        "tune_MAE": 141.13470001853673
+      },
+      "Random Forest": {
+        "selected": {
+          "n_estimators": 100,
+          "max_depth": 10,
+          "min_samples_leaf": 12,
+          "max_features": 0.8
+        },
+        "tune_MAE": 138.84216158618977
+      },
+      "Gradient Boosting": {
+        "selected": {
+          "max_iter": 150,
+          "learning_rate": 0.05,
+          "max_leaf_nodes": 31,
+          "l2_regularization": 2.0
+        },
+        "tune_MAE": 132.93851156608793
+      },
+      "LSTM": {
+        "hidden": 32,
+        "layers": 1,
+        "head_hidden": 32,
+        "dropout": 0.1,
+        "optimizer": "AdamW",
+        "lr": 0.0015,
+        "weight_decay": 0.0001,
+        "loss": "MAE",
+        "batch_size": 256,
+        "patience": 6,
+        "clip_norm": 1.0,
+        "best_epoch": 7,
+        "epochs_run": 13,
+        "best_tune_MAE": 89.9892578125,
+        "seconds": 17.961994000012055,
+        "parameters": 6145,
+        "torch": "2.16.0+cpu",
+        "history_samples": 48,
+        "history_step_quarter_hours": 4,
+        "refit_epochs": 7
+      }
+    }
+  }
+}

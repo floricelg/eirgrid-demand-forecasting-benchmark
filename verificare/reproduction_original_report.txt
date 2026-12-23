@@ -1,0 +1,8 @@
+PASS latency=0, seed=13: source lineage, quantiles and all six numerical tables.
+PASS latency=0, seed=37: source lineage, quantiles and all six numerical tables.
+PASS latency=0, seed=73: source lineage, quantiles and all six numerical tables.
+PASS latency=1, seed=13: source lineage, quantiles and all six numerical tables.
+PASS combined accuracy, H3 interaction analysis and seed sensitivity.
+PASS regenerated the four article figures from verified results.
+Scope: numerical reproduction from archived forecasts; no model refitting.
+NOT proof of real-time availability, external validation or independent replication.

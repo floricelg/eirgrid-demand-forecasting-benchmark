@@ -1,0 +1,12 @@
+{
+  "file": "System-Data-Qtr-Hourly-2025-v12(4).xlsx",
+  "sha256": "11eec44649426878e850f23949e3cbef9388252313062ab98a719dc405ceb6cc",
+  "rows": 35040,
+  "start_utc": "2025-01-01 00:00:00",
+  "end_utc": "2025-12-31 23:45:00",
+  "missing_demand": 0,
+  "quarter_hourly_utc": true,
+  "minimum_demand": 2780.56,
+  "maximum_demand": 6011.61,
+  "mean_demand": 3950.8736195776255
+}

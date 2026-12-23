@@ -1,0 +1,7 @@
+PASS all_stride1_latency0/seed_13: source SHA256, forecast lineage, three numerical tables.
+PASS all_stride1_latency0/seed_37: source SHA256, forecast lineage, three numerical tables.
+PASS all_stride1_latency0/seed_73: source SHA256, forecast lineage, three numerical tables.
+PASS all_stride1_latency1/seed_13: source SHA256, forecast lineage, three numerical tables.
+PASS classical_stride1_latency0/seed_13: source SHA256, forecast lineage, three numerical tables.
+PASS aggregated seed sensitivity; no training was performed.
+Scope: archived predictions and metrics, not exact independent model retraining.

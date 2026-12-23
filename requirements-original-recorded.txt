@@ -1,0 +1,10 @@
+# Direct dependencies identified from the researcher's final pip freeze and original run metadata.
+# Original training Python: 3.14.7 (Windows). Torch runtime was recorded as 2.16.0+cpu.
+# Package availability on a fresh machine was not independently verified.
+numpy==2.5.3
+pandas==2.3.3
+scikit-learn==1.10.0
+scipy==1.18.1
+openpyxl==3.1.5
+matplotlib==3.11.2
+torch==2.16.0

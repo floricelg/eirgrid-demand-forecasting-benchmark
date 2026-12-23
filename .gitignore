@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.venv/
+.idea/
+.vscode/
+rezultate/
+rezultate_reproduse/
+figuri_reproduse/
+# Source workbook: confirm redistribution permission before removing this rule.
+date/*.xlsx
+# Archived predictions embed measured demand values; confirm redistribution permission.
+rezultate_referinta/**/predictions_*.csv
+retraining_comparison.csv
+
+# Supplemental predictions contain observed demand; private local results by default.
+rezultate_refit/
+rezultate_refit_reproduse/
+figuri_manuscris_reproduse/
+rezultate_refit_referinta/**/predictions_*.csv

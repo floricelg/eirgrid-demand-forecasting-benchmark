@@ -1,0 +1,5 @@
+PASS rezultate_refit/all_stride1_latency0/seed_13: source SHA256, full prediction lineage, all three numerical tables
+PASS rezultate_refit/all_stride1_latency0/seed_37: source SHA256, full prediction lineage, all three numerical tables
+PASS rezultate_refit/all_stride1_latency0/seed_73: source SHA256, full prediction lineage, all three numerical tables
+PASS rezultate_refit/all_stride1_latency1/seed_13: source SHA256, full prediction lineage, all three numerical tables
+PASS rezultate_refit/classical_stride1_latency0/seed_13: source SHA256, full prediction lineage, all three numerical tables

@@ -1,0 +1,22 @@
+horizon,model,parameters,tune_MAE
+24h,Ridge,"{""alpha"": 0.1}",117.94933192618011
+24h,Ridge,"{""alpha"": 10.0}",117.67788676218139
+24h,Ridge,"{""alpha"": 100.0}",115.57374655022323
+24h,Random Forest,"{""n_estimators"": 100, ""max_depth"": 10, ""min_samples_leaf"": 12, ""max_features"": 0.8}",82.36989495557704
+24h,Random Forest,"{""n_estimators"": 100, ""max_depth"": 18, ""min_samples_leaf"": 4, ""max_features"": 0.8}",81.05797897449399
+24h,Gradient Boosting,"{""max_iter"": 150, ""learning_rate"": 0.05, ""max_leaf_nodes"": 15, ""l2_regularization"": 1.0}",90.27473822037878
+24h,Gradient Boosting,"{""max_iter"": 150, ""learning_rate"": 0.05, ""max_leaf_nodes"": 31, ""l2_regularization"": 2.0}",83.68959475004307
+7d,Ridge,"{""alpha"": 0.1}",179.77381206029162
+7d,Ridge,"{""alpha"": 10.0}",179.05317986826003
+7d,Ridge,"{""alpha"": 100.0}",173.64886664033384
+7d,Random Forest,"{""n_estimators"": 100, ""max_depth"": 10, ""min_samples_leaf"": 12, ""max_features"": 0.8}",114.93638781284974
+7d,Random Forest,"{""n_estimators"": 100, ""max_depth"": 18, ""min_samples_leaf"": 4, ""max_features"": 0.8}",110.98666263074809
+7d,Gradient Boosting,"{""max_iter"": 150, ""learning_rate"": 0.05, ""max_leaf_nodes"": 15, ""l2_regularization"": 1.0}",112.28056781247246
+7d,Gradient Boosting,"{""max_iter"": 150, ""learning_rate"": 0.05, ""max_leaf_nodes"": 31, ""l2_regularization"": 2.0}",107.55817512984306
+14d,Ridge,"{""alpha"": 0.1}",186.68898923513288
+14d,Ridge,"{""alpha"": 10.0}",185.6793279554704
+14d,Ridge,"{""alpha"": 100.0}",177.7911615009728
+14d,Random Forest,"{""n_estimators"": 100, ""max_depth"": 10, ""min_samples_leaf"": 12, ""max_features"": 0.8}",139.63637645711407
+14d,Random Forest,"{""n_estimators"": 100, ""max_depth"": 18, ""min_samples_leaf"": 4, ""max_features"": 0.8}",140.141266539794
+14d,Gradient Boosting,"{""max_iter"": 150, ""learning_rate"": 0.05, ""max_leaf_nodes"": 15, ""l2_regularization"": 1.0}",135.88967129868573
+14d,Gradient Boosting,"{""max_iter"": 150, ""learning_rate"": 0.05, ""max_leaf_nodes"": 31, ""l2_regularization"": 2.0}",132.93851156608793

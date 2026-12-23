@@ -1,0 +1,43 @@
+horizon,model,parameters,tune_MAE
+24h,Ridge,"{""alpha"": 0.1}",118.45689134575268
+24h,Ridge,"{""alpha"": 10.0}",118.24563046514207
+24h,Ridge,"{""alpha"": 100.0}",116.42174163848198
+24h,Ridge,"{""alpha"": 300.0}",114.24920804284335
+24h,Ridge,"{""alpha"": 1000.0}",112.71175430703951
+24h,Ridge,"{""alpha"": 3000.0}",113.86864693485359
+24h,Ridge,"{""alpha"": 10000.0}",122.24022624464529
+24h,Ridge,"{""alpha"": 30000.0}",154.61470910561022
+24h,Ridge,"{""alpha"": 100000.0}",228.02616570575267
+24h,Ridge,"{""alpha"": 1000000.0}",357.8628545063092
+24h,Random Forest,"{""n_estimators"": 100, ""max_depth"": 10, ""min_samples_leaf"": 12, ""max_features"": 0.8}",85.3540411504901
+24h,Random Forest,"{""n_estimators"": 100, ""max_depth"": 18, ""min_samples_leaf"": 4, ""max_features"": 0.8}",82.30599471460636
+24h,Gradient Boosting,"{""max_iter"": 150, ""learning_rate"": 0.05, ""max_leaf_nodes"": 15, ""l2_regularization"": 1.0}",94.2573498301205
+24h,Gradient Boosting,"{""max_iter"": 150, ""learning_rate"": 0.05, ""max_leaf_nodes"": 31, ""l2_regularization"": 2.0}",87.72106157919974
+7d,Ridge,"{""alpha"": 0.1}",180.43928902316318
+7d,Ridge,"{""alpha"": 10.0}",179.81729829830113
+7d,Ridge,"{""alpha"": 100.0}",174.7215355465436
+7d,Ridge,"{""alpha"": 300.0}",166.32888444417532
+7d,Ridge,"{""alpha"": 1000.0}",152.76099119985724
+7d,Ridge,"{""alpha"": 3000.0}",144.5613078699691
+7d,Ridge,"{""alpha"": 10000.0}",145.41620573603979
+7d,Ridge,"{""alpha"": 30000.0}",164.9252926632763
+7d,Ridge,"{""alpha"": 100000.0}",224.437270837544
+7d,Ridge,"{""alpha"": 1000000.0}",354.9126333363286
+7d,Random Forest,"{""n_estimators"": 100, ""max_depth"": 10, ""min_samples_leaf"": 12, ""max_features"": 0.8}",115.41302342413753
+7d,Random Forest,"{""n_estimators"": 100, ""max_depth"": 18, ""min_samples_leaf"": 4, ""max_features"": 0.8}",113.14797816358615
+7d,Gradient Boosting,"{""max_iter"": 150, ""learning_rate"": 0.05, ""max_leaf_nodes"": 15, ""l2_regularization"": 1.0}",112.20434290294105
+7d,Gradient Boosting,"{""max_iter"": 150, ""learning_rate"": 0.05, ""max_leaf_nodes"": 31, ""l2_regularization"": 2.0}",106.72562265300711
+14d,Ridge,"{""alpha"": 0.1}",187.19160967202035
+14d,Ridge,"{""alpha"": 10.0}",186.3093736814069
+14d,Ridge,"{""alpha"": 100.0}",178.91874960826826
+14d,Ridge,"{""alpha"": 300.0}",166.98036038970093
+14d,Ridge,"{""alpha"": 1000.0}",150.5944042161573
+14d,Ridge,"{""alpha"": 3000.0}",143.50058735884147
+14d,Ridge,"{""alpha"": 10000.0}",149.8355010042142
+14d,Ridge,"{""alpha"": 30000.0}",173.02818140124396
+14d,Ridge,"{""alpha"": 100000.0}",231.76167638388833
+14d,Ridge,"{""alpha"": 1000000.0}",356.5309538594594
+14d,Random Forest,"{""n_estimators"": 100, ""max_depth"": 10, ""min_samples_leaf"": 12, ""max_features"": 0.8}",138.82173913818386
+14d,Random Forest,"{""n_estimators"": 100, ""max_depth"": 18, ""min_samples_leaf"": 4, ""max_features"": 0.8}",140.44867981565008
+14d,Gradient Boosting,"{""max_iter"": 150, ""learning_rate"": 0.05, ""max_leaf_nodes"": 15, ""l2_regularization"": 1.0}",130.7372536556279
+14d,Gradient Boosting,"{""max_iter"": 150, ""learning_rate"": 0.05, ""max_leaf_nodes"": 31, ""l2_regularization"": 2.0}",130.36071567779376

@@ -1,0 +1,7 @@
+One-year retrospective study, one common 56-day test; 5376 targets are not independent. The same period was assessed in earlier manuscript versions; results are revised retrospective evidence, not a new untouched external test.
+Primary seed=13; other seeds are sensitivity, not new independent observations.
+Daily mean losses, 7/14-day moving-block bootstrap percentile CIs, approximate HAC DM tests. Few independent blocks; inference exploratory, intervals unadjusted, DM p-values Holm-adjusted.
+H1 complexity comparisons use Ridge; seasonal baseline additionally reported. H2 reports paired absolute MAE and changes in relative gain, without interpreting gain alone.
+H3 uses separate calibration residual offsets for each tau, model, horizon; marginal calibration only. Rank changes descriptive; uncertainty and coverage must also be considered.
+Decision scenario uses hypothetical cost ratios tau/(1-tau). Calibration offsets and selection share the calibration set; evaluation uses later test observations. Peak threshold = training demand 90th percentile. Illustrative review flags: marginal undercoverage >5 percentage points, peak undercoverage >10 points, or loss worse than Ridge. These are author-proposed example thresholds, not expert-validated requirements. Shortfall/excess MW are forecast-error proxies, not actual energy served, financial costs or emissions.
+No weather data, no expert or external validation. No deployment recommendation from test rankings.
