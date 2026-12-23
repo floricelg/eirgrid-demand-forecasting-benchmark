@@ -1,6 +1,6 @@
 # EirGrid: model governance, seasonal adaptation and asymmetric risk
 
-Private verification package for the revised manuscript **Guvernanța inteligenței artificiale în prognoza cererii de energie electrică: risc economic și utilizarea eficientă a resurselor în perspectiva economiei circulare**.
+Public companion repository for the revised manuscript **Guvernanța inteligenței artificiale în prognoza cererii de energie electrică: risc economic și utilizarea eficientă a resurselor în perspectiva economiei circulare**.
 
 ## Two separate protocols
 
@@ -29,7 +29,21 @@ Portal: https://www.eirgrid.ie/grid/system-and-renewable-data-reports
 File: `date/System-Data-Qtr-Hourly-2025-v12(4).xlsx`.
 SHA-256: `11eec44649426878e850f23949e3cbef9388252313062ab98a719dc405ceb6cc`.
 
-The workbook and predictions containing measured demand are included here for private verification using the researcher's supplied copy. Rights to public redistribution have not been independently established. Before making a GitHub repository public, confirm EirGrid reuse/redistribution terms, obtain coauthor approval and agree on licensing. The .gitignore excludes the source workbook and raw prediction archives; if rights are not confirmed, do not add them to public Git. Archive reproduction needs those files locally. The package is not a public release and no files have been published on GitHub.
+The complete local verification archive contains the workbook and predictions. The public repository intentionally excludes the workbook and raw prediction archives through .gitignore unless redistribution rights are confirmed. Archive reproduction requires obtaining the identical source file and the full archived predictions, or producing suitable new predictions by running the training pipeline; the public aggregate results and figures remain available for inspection. Source data and full predictions can be provided to the editorial team subject to applicable reuse terms. The public code is not evidence that independent retraining on a new machine has been completed.
+
+## Romanian and English figures
+
+The Romanian manuscript figures are in `figuri_manuscris/`. The English equivalents use the same numerical inputs and are in `figuri_manuscris_EN/`. Generate the six English figures locally after placing the exact workbook and full reference prediction archives at the documented paths:
+
+```bash
+python scripturi/generate_manuscript_figures_en.py
+```
+
+This step does not retrain any model. The optional conceptual overview in Romanian and English is in `figuri_sinteza/`; it does not report a new experiment and may be regenerated with:
+
+```bash
+python scripturi/generate_governance_overview.py
+```
 
 ## Optional model retraining
 

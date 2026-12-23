@@ -19,7 +19,7 @@ ax.plot(daily.index,daily.values,color='#17384e',lw=1.3,label='Cerere medie ziln
 ax.set_xlim(pd.Timestamp('2025-01-01'),pd.Timestamp('2026-01-01')); ax.set_ylabel('Cerere medie (MW)')
 ax.xaxis.set_major_locator(mdates.MonthLocator(interval=2)); ax.xaxis.set_major_formatter(mdates.DateFormatter('%m.%Y'))
 ax.grid(axis='y',alpha=.25); ax.legend(ncol=3,loc='upper center',bbox_to_anchor=(.5,-.20),frameon=False,fontsize=8)
-fig.subplots_adjust(left=.11,right=.98,top=.96,bottom=.32); fig.savefig(OUT/'figura_1.png',dpi=400);plt.close(fig)
+fig.subplots_adjust(left=.11,right=.95,top=.96,bottom=.32); fig.savefig(OUT/'figura_1.png',dpi=400);plt.close(fig)
 
 horizons=['24h','7d','14d']; titles=['24 de ore','7 zile','14 zile']
 g=pd.read_csv(R/'tabele/governance_calibration_selected.csv')
